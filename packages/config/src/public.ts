@@ -3,7 +3,7 @@ import type { PageConfig } from '@flarewatch/shared';
 export const pageConfig: PageConfig = {
   title: 'FlareWatch',
   links: [
-    { label: 'GitHub', link: 'https://github.com/zhangyiwu/flarewatch' },
+    { label: 'GitHub', link: 'https://github.com/zhangyiw/flarewatch' },
     { label: 'Cloudflare', link: 'https://www.cloudflare.com/' },
   ],
   group: {
