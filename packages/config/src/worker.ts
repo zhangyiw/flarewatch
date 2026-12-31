@@ -10,7 +10,7 @@ export const workerConfig: WorkerConfig = {
     {
       // 个人博客
       id: 'yiwu_blog',
-      name: 'Yiwu\'s Blog',
+      name: "Yiwu's Blog",
       method: 'GET',
       target: 'https://blog.yiwu.dev',
       expectedCodes: [200],
@@ -39,9 +39,9 @@ export const workerConfig: WorkerConfig = {
       expectedCodes: [200],
       responseKeyword: 'magpie',
       checkEveryMinutes: 5,
-      downAfterChecks: 2,      
+      downAfterChecks: 2,
       timeout: 10000,
-      link: 'false', // Links to status page, not the API endpoint
+      link: false,
     },
     {
       id: 'edgessh_site',
@@ -50,7 +50,7 @@ export const workerConfig: WorkerConfig = {
       target: 'https://ssh.yiwu.dev/',
       expectedCodes: [200],
       checkEveryMinutes: 5,
-      downAfterChecks: 2,       
+      downAfterChecks: 2,
       timeout: 10000,
     },
     {
@@ -71,7 +71,7 @@ export const workerConfig: WorkerConfig = {
       timeout: 5000,
       checkEveryMinutes: 1,
       downAfterChecks: 2,
-      private: true,  
+      private: true,
     },
   ],
 };

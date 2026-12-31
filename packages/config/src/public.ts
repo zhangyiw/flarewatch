@@ -7,8 +7,8 @@ export const pageConfig: PageConfig = {
     { label: 'Cloudflare', link: 'https://www.cloudflare.com/' },
   ],
   group: {
-    Websites: ['yiwu_blog', 'flarewatch','edgessh_site',''],
+    Websites: ['yiwu_blog', 'flarewatch', 'edgessh_site'],
     APIs: ['magpie_home_api'],
-    'VPS': ['vps_hongkong1', 'vps_tokyo1'],
+    VPS: ['vps_hongkong1', 'vps_tokyo1'],
   },
 };
