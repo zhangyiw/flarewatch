@@ -2,6 +2,7 @@ import type { PageConfig } from '@flarewatch/shared';
 
 export const pageConfig: PageConfig = {
   title: 'FlareWatch',
+  timezone: 'Asia/Shanghai',
   links: [
     { label: 'GitHub', link: 'https://github.com/zhangyiw/flarewatch' },
     { label: 'Cloudflare', link: 'https://www.cloudflare.com/' },
